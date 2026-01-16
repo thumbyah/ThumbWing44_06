@@ -1,0 +1,4 @@
+config SHIELD_THUMBWING44_03_LEFT
+    def_bool $(shields_list_contains,thumbwing44_03_left)
+config SHIELD_THUMBWING44_03_RIGHT
+    def_bool $(shields_list_contains,thumbwing44_03_right)

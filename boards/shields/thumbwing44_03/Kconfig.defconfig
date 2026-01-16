@@ -1,0 +1,14 @@
+
+if SHIELD_THUMBWING44_03_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "thumbwing44_03"
+
+endif
+
+if SHIELD_THUMBWING44_03_LEFT || SHIELD_THUMBWING44_03_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

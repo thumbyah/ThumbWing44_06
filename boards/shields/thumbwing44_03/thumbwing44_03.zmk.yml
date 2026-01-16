@@ -1,0 +1,14 @@
+
+file_format: "1"
+id: thumbwing44_03
+name: thumbwing44_03
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
+siblings:
+  - thumbwing44_03_left
+  - thumbwing44_03_right
